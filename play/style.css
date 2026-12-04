@@ -34,7 +34,7 @@ nav a { text-underline-offset: .25em; }
   gap: clamp(1.75rem, 5vw, 4.5rem);
   padding-block: clamp(2rem, 7vw, 5.75rem);
 }
-.hero h1 { font-size: clamp(3.25rem, 7.5vw, 7rem); letter-spacing: -.073em; line-height: .94; font-weight: 900; }
+.hero h1 { font-size: clamp(2.3rem, 5.3vw, 3.75rem); letter-spacing: -.025em; line-height: 1.12; font-weight: 750; text-wrap: balance; }
 .hero p { margin-top: .75rem; color: #d7def0; max-width: 43ch; }
 .hero .lead { margin-top: 1.35rem; color: var(--lime); font-weight: 750; font-size: clamp(1.12rem, 2.2vw, 1.45rem); }
 .hero-art { border-radius: 1.5rem; overflow: hidden; box-shadow: 0 1rem 2rem #070b1870; }
@@ -61,7 +61,6 @@ figcaption h3 { font-size: clamp(1.05rem, 2vw, 1.3rem); line-height: 1.22; }
 
 @media (max-width: 830px) {
   .hero { grid-template-columns: 1fr; }
-  .hero h1 br { display: none; }
   .hero-art { max-width: 640px; }
 }
 @media (max-width: 590px) {
