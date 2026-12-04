@@ -40,10 +40,12 @@ nav a { text-underline-offset: .25em; }
 .hero-art { border-radius: 1.5rem; overflow: hidden; box-shadow: 0 1rem 2rem #070b1870; }
 .hero-art img { width: 100%; }
 .downloads { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.35rem; }
-.store { display: inline-flex; align-items: center; min-height: 3rem; padding: .65rem .95rem; border: 1px solid transparent; border-radius: .65rem; font-weight: 750; text-decoration: none; }
+.store { display: inline-flex; align-items: center; gap: .55rem; min-height: 3rem; padding: .65rem .95rem; border: 1px solid transparent; border-radius: .65rem; font-weight: 750; text-decoration: none; }
+.store img { flex: none; }
 .store:hover { text-decoration: underline; text-underline-offset: .2em; }
 .apple { background: var(--lime); color: var(--ink); }
 .google { border-color: #8392b0; color: white; }
+.google img { filter: invert(1); }
 .hero .availability { font-size: .85rem; }
 
 .gameplay { background: var(--paper); color: var(--ink); color-scheme: light; padding-block: clamp(2.25rem, 6vw, 4.5rem); }
