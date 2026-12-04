@@ -45,7 +45,6 @@ nav a { text-underline-offset: .25em; }
 .store:hover { text-decoration: underline; text-underline-offset: .2em; }
 .apple { background: var(--lime); color: var(--ink); }
 .google { border-color: #8392b0; color: white; }
-.google img { filter: invert(1); }
 .hero .availability { font-size: .85rem; }
 
 .gameplay { background: var(--paper); color: var(--ink); color-scheme: light; padding-block: clamp(2.25rem, 6vw, 4.5rem); }
